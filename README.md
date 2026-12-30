@@ -1,5 +1,9 @@
 # 우리는 승리했습니다.
 
+## Campus War: AI Game Build 공모전 출품작
+
+**Ppopi Games**가 2026년 12월 20일 서울대학교에서 열린 공모전에 참가해 현장에서 하루 동안 개발한 게임입니다. [대회 제출본 보기](https://github.com/Codex-Community-Korea/D13-Ppopi-Games/tree/43d62968bde365b51b42c25d032b0d49bd4fc46e)
+
 **3인칭 생존 어드벤처** · 한국어 · Godot 4.8 · Windows 64비트
 
 ![승전 소식을 듣고 환호하는 광장 한쪽에서 열다섯 살 에밀이 편지를 읽는다.](docs/screenshots/square.jpg)
@@ -88,7 +92,9 @@ godot --path game
 
 ## 제작 기록
 
-**Ppopi Games**가 Campus War AI Game Build에서 만든 작품입니다. 이 개인 저장소는 [대회 제출본](https://github.com/Codex-Community-Korea/D13-Ppopi-Games/tree/43d62968bde365b51b42c25d032b0d49bd4fc46e)의 게임 소스와 커밋 이력을 유지합니다.
+**참가 팀** Ppopi Games · D조 D13 · 서울대학교 39동
+
+이 저장소는 공모전에 제출한 게임 소스와 당시의 커밋 이력을 그대로 보존한 개인 저장소입니다.
 
 대회 전에는 이야기와 장면을 기획하고 별도 프로젝트에서 기술을 시험했습니다. 대회 당일 새 프로젝트에서 Codex로 이동, 동행, 순찰, 저장, 장면 연출 등을 나누어 개발하고 아흐레의 이야기를 하나의 캠페인으로 연결했습니다. 가족사진은 Codex의 이미지 생성 도구로 만들었고 음악과 환경음, 효과음은 당일 직접 합성했습니다.
 
